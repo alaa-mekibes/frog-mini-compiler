@@ -398,8 +398,8 @@ The UI class acts as the controller that orchestrates the compilation pipeline. 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/frog-compiler.git
-cd frog-compiler
+git clone https://github.com/yourusername/frog-mini-compiler.git
+cd frog-mini-compiler
 ```
 
 2. **Open the application**
