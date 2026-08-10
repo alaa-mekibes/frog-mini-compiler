@@ -2,6 +2,8 @@
 
 A simple compiler built from scratch for the "Frog" programming language. This project implements the three main phases of compilation: lexical analysis, syntax analysis, and semantic analysis with code execution.
 
+![](./screenshot.png)
+
 ## 📋 Table of Contents
 - [Overview](#overview)
 - [Language Syntax](#language-syntax)
